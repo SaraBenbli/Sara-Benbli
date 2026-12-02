@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Commande – BookStore</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <header class="entete">
+      <a class="logo" href="index.html"
+        ><span class="marque"></span>BookStore</a
+      >
+      <nav aria-label="Navigation principale">
+        <a href="index.html">Accueil</a>
+        <a href="produits.html">Catalogue</a>
+        <a href="panier.html">Panier (<span id="nb-panier">0</span>)</a>
+        <a href="commande.html">Commande</a>
+      </nav>
+    </header>
+
+    <main>
+      <section>
+        <h1>Passer la commande</h1>
+        <p id="resume"></p>
+        <form id="form-commande" novalidate>
+          <div>
+            <label for="prenom">Prénom</label>
+            <input
+              type="text"
+              id="prenom"
+              name="prenom"
+              required
+              minlength="2"
+              data-msg="Saisissez au moins 2 caractères."
+            />
+            <small class="erreur"></small>
+          </div>
+          <div>
+            <label for="nom">Nom</label>
+            <input
+              type="text"
+              id="nom"
+              name="nom"
+              required
+              minlength="2"
+              data-msg="Saisissez au moins 2 caractères."
+            />
+            <small class="erreur"></small>
+          </div>
+          <div>
+            <label for="email">Adresse e-mail</label>
+            <input
+              type="email"
+              id="email"
+              name="email"
+              required
+              data-msg="Saisissez une adresse e-mail valide."
+            />
+            <small class="erreur"></small>
+          </div>
+          <div>
+            <label for="tel">Téléphone</label>
+            <input
+              type="tel"
+              id="tel"
+              name="tel"
+              required
+              pattern="[0-9]{8}"
+              data-msg="Saisissez 8 chiffres, par exemple 22123456."
+            />
+            <small class="erreur"></small>
+          </div>
+          <div class="pleine">
+            <label for="adresse">Adresse de livraison</label>
+            <input
+              type="text"
+              id="adresse"
+              name="adresse"
+              required
+              minlength="8"
+              data-msg="Saisissez une adresse complète (8 caractères minimum)."
+            />
+            <small class="erreur"></small>
+          </div>
+          <div>
+            <label for="livraison">Mode de livraison</label>
+            <select id="livraison" name="livraison" required>
+              <option value="">Choisir</option>
+              <option value="domicile">Livraison à domicile</option>
+              <option value="retrait">Retrait en librairie</option>
+            </select>
+            <small class="erreur"></small>
+          </div>
+          <div>
+            <label for="paiement">Mode de paiement (fictif)</label>
+            <select id="paiement" name="paiement" required>
+              <option value="">Choisir</option>
+              <option value="carte">Carte bancaire</option>
+              <option value="livraison">Paiement à la livraison</option>
+            </select>
+            <small class="erreur"></small>
+          </div>
+          <div class="pleine">
+            <button type="submit" class="btn">Vérifier ma commande</button>
+          </div>
+        </form>
+        <p id="message" class="erreur"></p>
+        <div id="recap"></div>
+        <button type="button" id="confirmer" class="btn" hidden>
+          Confirmer la commande
+        </button>
+        <p id="succes" class="succes"></p>
+      </section>
+    </main>
+
+    <footer class="pied"><p>BookStore – Projet de développement web</p></footer>
+    <script src="js/script.js"></script>
+  </body>
+</html>

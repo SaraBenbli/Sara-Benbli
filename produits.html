@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Catalogue – BookStore</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <header class="entete">
+      <a class="logo" href="index.html"
+        ><span class="marque"></span>BookStore</a
+      >
+      <nav aria-label="Navigation principale">
+        <a href="index.html">Accueil</a>
+        <a href="produits.html">Catalogue</a>
+        <a href="panier.html">Panier (<span id="nb-panier">0</span>)</a>
+        <a href="commande.html">Commande</a>
+      </nav>
+    </header>
+
+    <main>
+      <section>
+        <h1>Catalogue</h1>
+        <div class="outils">
+          <div>
+            <label for="recherche">Rechercher</label>
+            <input type="search" id="recherche" placeholder="Titre ou auteur" />
+          </div>
+          <div>
+            <label for="filtre">Catégorie</label>
+            <select id="filtre">
+              <option value="">Toutes</option>
+              <option value="Romans">Romans</option>
+              <option value="Bandes dessinées">Bandes dessinées</option>
+              <option value="Livres éducatifs">Livres éducatifs</option>
+              <option value="Ouvrages professionnels">
+                Ouvrages professionnels
+              </option>
+            </select>
+          </div>
+        </div>
+        <p id="info" class="succes" role="status"></p>
+        <div id="liste" class="liste"></div>
+      </section>
+    </main>
+
+    <footer class="pied"><p>BookStore – Projet de développement web</p></footer>
+    <script src="js/script.js"></script>
+  </body>
+</html>

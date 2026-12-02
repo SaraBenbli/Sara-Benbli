@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Panier – BookStore</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <header class="entete">
+      <a class="logo" href="index.html"
+        ><span class="marque"></span>BookStore</a
+      >
+      <nav aria-label="Navigation principale">
+        <a href="index.html">Accueil</a>
+        <a href="produits.html">Catalogue</a>
+        <a href="panier.html">Panier (<span id="nb-panier">0</span>)</a>
+        <a href="commande.html">Commande</a>
+      </nav>
+    </header>
+
+    <main>
+      <section>
+        <h1>Mon panier</h1>
+        <p id="panier-vide">
+          Votre panier est vide. Ajoutez un livre depuis le catalogue.
+        </p>
+        <div class="defile">
+          <table id="table-panier" hidden>
+            <thead>
+              <tr>
+                <th>Livre</th>
+                <th>Prix</th>
+                <th>Quantité</th>
+                <th>Sous-total</th>
+                <th></th>
+              </tr>
+            </thead>
+            <tbody id="corps-panier"></tbody>
+            <tfoot>
+              <tr>
+                <th colspan="3">Total</th>
+                <td id="total">0.00 DT</td>
+                <td></td>
+              </tr>
+            </tfoot>
+          </table>
+        </div>
+        <div class="actions">
+          <a class="btn secondaire" href="produits.html"
+            >Continuer mes achats</a
+          >
+          <a class="btn" id="vers-commande" href="commande.html" hidden
+            >Passer la commande</a
+          >
+        </div>
+      </section>
+    </main>
+
+    <footer class="pied"><p>BookStore – Projet de développement web</p></footer>
+    <script src="js/script.js"></script>
+  </body>
+</html>

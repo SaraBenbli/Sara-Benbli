@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>BookStore – Librairie en ligne</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <header class="entete">
+      <a class="logo" href="index.html"
+        ><span class="marque"></span>BookStore</a
+      >
+      <nav aria-label="Navigation principale">
+        <a href="index.html">Accueil</a>
+        <a href="produits.html">Catalogue</a>
+        <a href="panier.html">Panier (<span id="nb-panier">0</span>)</a>
+        <a href="commande.html">Commande</a>
+      </nav>
+    </header>
+
+    <section class="hero">
+      <h1>Un livre pour chaque lecteur</h1>
+      <p>
+        Romans en français, anglais, allemand et arabe, bandes dessinées, livres
+        éducatifs et ouvrages professionnels.
+      </p>
+      <a class="btn" href="produits.html">Voir le catalogue</a>
+    </section>
+
+    <main>
+      <section>
+        <h2>Nos catégories</h2>
+        <div class="categories">
+          <article>
+            <h3>Romans</h3>
+            <p>Fantasy, romantique, action et historique, en quatre langues.</p>
+          </article>
+          <article>
+            <h3>Bandes dessinées</h3>
+            <p>Les grands classiques de l'aventure et de l'humour.</p>
+          </article>
+          <article>
+            <h3>Livres éducatifs</h3>
+            <p>Scolaire, jeunesse, culture générale et numérique interactif.</p>
+          </article>
+          <article>
+            <h3>Ouvrages professionnels</h3>
+            <p>Informatique et gestion pour progresser dans son métier.</p>
+          </article>
+        </div>
+      </section>
+
+      <section>
+        <h2>Notre sélection</h2>
+        <div id="vedette" class="liste"></div>
+      </section>
+    </main>
+
+    <footer class="pied"><p>BookStore – Projet de développement web</p></footer>
+    <script src="js/script.js"></script>
+  </body>
+</html>

@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Fiche produit – BookStore</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <header class="entete">
+      <a class="logo" href="index.html"
+        ><span class="marque"></span>BookStore</a
+      >
+      <nav aria-label="Navigation principale">
+        <a href="index.html">Accueil</a>
+        <a href="produits.html">Catalogue</a>
+        <a href="panier.html">Panier (<span id="nb-panier">0</span>)</a>
+        <a href="commande.html">Commande</a>
+      </nav>
+    </header>
+
+    <main>
+      <section>
+        <a class="retour" href="produits.html">Retour au catalogue</a>
+        <article id="fiche" class="fiche-contenu">
+          <img id="fiche-img" src="" alt="" />
+          <div>
+            <h1 id="fiche-titre"></h1>
+            <p id="fiche-auteur" class="auteur"></p>
+            <p id="fiche-detail"></p>
+            <ul id="fiche-carac"></ul>
+            <p id="fiche-prix" class="prix"></p>
+            <label for="fiche-qte">Quantité</label>
+            <input type="number" id="fiche-qte" min="1" max="99" value="1" />
+            <div class="actions">
+              <button type="button" id="fiche-ajout" class="btn">
+                Ajouter au panier
+              </button>
+              <a class="btn secondaire" href="panier.html">Voir le panier</a>
+            </div>
+            <p id="info" class="succes" role="status"></p>
+          </div>
+        </article>
+      </section>
+    </main>
+
+    <footer class="pied"><p>BookStore – Projet de développement web</p></footer>
+    <script src="js/script.js"></script>
+  </body>
+</html>
